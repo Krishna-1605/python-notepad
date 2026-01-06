@@ -1,9 +1,9 @@
 # Different types of numbers in Python
 
 integer = 10
-integer2 = 40               # int
+integer2 = 70               # int
 float_a = 3.5
-float_b =  54.7             #float
+float_b =  59.7             #float
 complex_a = 2 + 4j         # complex
 
 # Performing operations
