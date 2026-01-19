@@ -6,3 +6,4 @@ for x in adj:
         print(x, y)
 print("Welcome to gitbash")
 print("Learning Git staging")
+print("completed git")
