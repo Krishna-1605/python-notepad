@@ -1,6 +1,6 @@
 # Different types of numbers in Python
 
-integer = 10
+integer = 17
 integer2 = 70               # int
 float_a = 3.5
 float_b =  59.7             #float
