@@ -10,7 +10,7 @@ print(names)
 #
 names = {"Krishna","Palani","Sai","Nagini"}
 print (type(names))
-#length
+#leng
 names = {"Krishna","Palani","Sai","Nagini"}
 print(len(names))
 #access
